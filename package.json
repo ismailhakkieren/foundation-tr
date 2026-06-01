@@ -1,0 +1,14 @@
+{
+  "name": "foundation-tr",
+  "version": "1.0.0",
+  "description": "Foundation (Zurb) için Türkçe aria-label ve form validation lokalizasyonu.",
+  "main": "src/foundation-tr.js",
+  "files": ["src", "examples", "README.md", "LICENSE"],
+  "scripts": { "test": "echo \"No tests yet\" && exit 0" },
+  "keywords": ["foundation", "zurb", "turkish", "türkçe", "tr", "i18n", "a11y"],
+  "author": "İsmail Hakkı Eren",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/ismailhakkieren/foundation-tr.git" },
+  "homepage": "https://github.com/ismailhakkieren/foundation-tr",
+  "peerDependencies": { "foundation-sites": ">=6.0.0" }
+}

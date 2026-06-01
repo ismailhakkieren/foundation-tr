@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Foundation TR — Demo</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/foundation-sites@6.7.5/dist/css/foundation.min.css">
+</head>
+<body>
+  <div class="top-bar">
+    <div class="top-bar-left">
+      <ul class="menu">
+        <li class="menu-text">Foundation TR</li>
+        <li><a href="#">Ana Sayfa</a></li>
+        <li><a href="#">Hakkımızda</a></li>
+        <li><a href="#">İletişim</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="grid-container" style="padding: 30px 0;">
+    <h1>Foundation Türkçe Demo</h1>
+
+    <div class="callout warning">
+      <h5>Uyarı</h5>
+      <p>Bu Türkçe Foundation kart örneğidir.</p>
+      <button class="close-button" data-close type="button">
+        <span aria-hidden="true">&times;</span>
+      </button>
+    </div>
+
+    <h3>Form</h3>
+    <form>
+      <label>Ad Soyad
+        <input type="text" placeholder="Adınız Soyadınız" required>
+      </label>
+      <label>E-posta
+        <input type="email" placeholder="ornek@site.com" required>
+        <span class="help-text">Geçerli bir e-posta giriniz.</span>
+      </label>
+      <button class="button primary" type="submit">Gönder</button>
+    </form>
+
+    <h3>Sayfalama</h3>
+    <ul class="pagination" role="navigation">
+      <li class="pagination-previous"><a href="#"></a></li>
+      <li class="current">1</li>
+      <li><a href="#">2</a></li>
+      <li><a href="#">3</a></li>
+      <li class="pagination-next"><a href="#"></a></li>
+    </ul>
+  </div>
+
+  <script src="../src/foundation-tr.js"></script>
+  <script>FoundationTR.autoInit();</script>
+</body>
+</html>
